@@ -38,11 +38,11 @@ Radiant タブ：各観測の流星の経路（空の上）と、見かけの放
 
 ## Credits / クレジット
 
-RYUSEI is a Python port of METEOR J2000 v2.11 (K. Hoshina, H. Terada and K. Ohtsuka, 1996;
+RYUSEI is a Python port of METEOR J2000 v2.11 (K. Hoshina, H. Terada, K. Shirakawa and K. Ohtsuka, 1996;
 Kanto Photographic Meteor Network / Tokyo Meteor Network), written in N88-BASIC. Shinsuke Abe ported it to Python,
 built the GUI and added the alpha–beta deceleration and mass fit, dark flight, video measurement and the WMPL comparison.
 
-RYUSEI は、METEOR J2000 v2.11（保科・寺田・大塚、1996 年、関東流星写真網・東京流星ネットワーク、N88-BASIC）を
+RYUSEI は、METEOR J2000 v2.11（保科・寺田・白川・大塚、1996 年、関東流星写真網・東京流星ネットワーク、N88-BASIC）を
 阿部新助 (Shinsuke Abe) が Python に移して GUI 化し、alpha–beta による減速と質量の当てはめ、ダークフライト、
 動画からの測定、WMPL との比較などを加えたソフトウェアです。
 
@@ -51,7 +51,7 @@ Wind data: Open-Meteo (JMA MSM/GSM, NOAA GFS, ECMWF IFS) and the University of W
 
 ## References / 参考文献
 
-1. Hoshina K, Terada H, Ohtsuka K (1996) METEOR J2000 v2.11. Kanto Photographic Meteor (KPM) Network.
+1. Hoshina K, Terada H, Shirakawa K, Ohtsuka K (1996) METEOR J2000 v2.11. Kanto Photographic Meteor (KPM) Network.
 2. Gritsevich M I (2009) Determination of parameters of meteor bodies based on flight observational data. Advances in Space Research, 44, 323–334.
 3. Sansom E K, Gritsevich M, Devillepoix H A R, et al. (2019) Determining fireball fates using the α–β criterion. The Astrophysical Journal, 885, 115.
 4. Vida D, Gural P S, Brown P G, Campbell-Brown M, Wiegert P (2020) Estimating trajectories of meteors: an observational Monte Carlo approach – I. Theory. Monthly Notices of the Royal Astronomical Society, 491, 2688–2705.
