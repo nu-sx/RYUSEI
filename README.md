@@ -55,5 +55,6 @@ Wind data: Open-Meteo (JMA MSM/GSM, NOAA GFS, ECMWF IFS) and the University of W
 2. Gritsevich M I (2009) Determination of parameters of meteor bodies based on flight observational data. Advances in Space Research, 44, 323–334.
 3. Sansom E K, Gritsevich M, Devillepoix H A R, et al. (2019) Determining fireball fates using the α–β criterion. The Astrophysical Journal, 885, 115.
 4. Vida D, Gural P S, Brown P G, Campbell-Brown M, Wiegert P (2020) Estimating trajectories of meteors: an observational Monte Carlo approach – I. Theory. Monthly Notices of the Royal Astronomical Society, 491, 2688–2705.
+5. Abe S, et al. (submitted) A Geminid fireball penetrating to 35.4 km: strength and survival of a large Phaethon meteoroid. Astronomy & Astrophysics.
 
 Abe Laboratory, Department of Aerospace Engineering, Nihon University / 日本大学 理工学部 航空宇宙工学科 阿部研究室
